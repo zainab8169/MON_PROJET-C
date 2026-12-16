@@ -4,7 +4,7 @@
 #include "operations.h"
 
 int main() {
-    int x = 30, y = 5;
+    int x = 100, y = 5;
 
     printf("*** Calculatrice basique ***\n");
     printf("Valeurs initiales : x = %d, y = %d\n", x, y);
@@ -20,7 +20,7 @@ int main() {
     }
 
     printf("\n--- Test avec nouvelles valeurs ---\n");
-    x = 100;
+    x = 15;
     y = 3;
 
     printf("\nNouvelles valeurs : x = %d, y = %d\n", x, y);
