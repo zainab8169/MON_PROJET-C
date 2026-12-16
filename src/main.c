@@ -20,7 +20,7 @@ int main() {
     }
 
     printf("\n--- Test avec nouvelles valeurs ---\n");
-    x = 100;
+    x = 15;
     y = 3;
 
     printf("\nNouvelles valeurs : x = %d, y = %d\n", x, y);
